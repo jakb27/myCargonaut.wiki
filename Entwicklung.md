@@ -1,4 +1,4 @@
-Die Webapplikation myCargonaut ist im Rahmen des Moduls "[Konzepte moderner Softwareentwicklung](https://www.thm.de/organizer/?option=com_organizer&view=SubjectItem&id=2188)" an der Technischen Hochschule Mittelhessen entstanden. Bei der Entwicklung wurde mit SCRUM gearbeitet. Dabei waren die Sprints immer zeitlich mit den Veranstaltungen abgestimmt. 
+Die Webapplikation myCargonaut ist im Rahmen des Moduls "[Konzepte moderner Softwareentwicklung](https://www.thm.de/organizer/?option=com_organizer&view=SubjectItem&id=2188)" während des WS21/22 an der Technischen Hochschule Mittelhessen entstanden. Bei der Entwicklung wurde mit SCRUM gearbeitet. Dabei waren die Sprints immer zeitlich mit den Veranstaltungen abgestimmt. 
 
 ## Verwendete Technologien
 - [Angular](https://angular.io/): Frontend
