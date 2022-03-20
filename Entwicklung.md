@@ -13,6 +13,9 @@ Die Webapplikation myCargonaut ist im Rahmen des Moduls "[Konzepte moderner Soft
 ## Klassendiagramm
 ![Klassendiagramm](https://github.com/jakb27/myCargonaut/blob/main/models/UML/Klassendiagramm.png?raw=true)
 
+- [Für nähere Betrachtung](https://github.com/jakb27/myCargonaut/raw/main/models/UML/Klassendiagramm.png?raw=true)
+- Alternativ: Datei "myCargonaut/models/UML/Klassendiagramm.drawio" downloaden und in [draw.io](draw.io) ansehen
+
 ## Entwickler
 - [Jamah Akbary](https://github.com/jakb27)
 - [Tim Luca Eggers](https://github.com/freeZe2511)
