@@ -11,3 +11,9 @@ Die Webapplikation myCargonaut ist im Rahmen des Moduls "Konzepte moderner Softw
 - [Discord](https://discord.com/): Kommunikation
 - [draw.io](draw.io): Wireframes, UML-Diagramme
 - [figma](https://www.figma.com/): Mockups
+
+## Entwickler
+- Jamah Akbary
+- Tim Luca Eggers
+- Carelle Djuffo Nzangue
+- Dario Pläschke
