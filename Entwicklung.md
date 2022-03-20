@@ -11,7 +11,7 @@ Die Webapplikation myCargonaut ist im Rahmen des Moduls "Konzepte moderner Softw
 - [figma](https://www.figma.com/): Mockups
 
 ## Entwickler
-- Jamah Akbary
-- Tim Luca Eggers
-- Carelle Djuffo Nzangue
-- Dario Pläschke
+- [Jamah Akbary](https://github.com/jakb27)
+- [Tim Luca Eggers](https://github.com/freeZe2511)
+- [Carelle Djuffo Nzangue](https://github.com/djuffocarelle)
+- [Dario Pläschke](https://github.com/Dario36)
