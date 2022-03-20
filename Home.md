@@ -14,7 +14,7 @@ Hier findest du weitere Informationen zum Projekt myCargonaut.
   * Mockups
 - [Dokumentation](https://jakb27.github.io/myCargonaut/)
 
-### Weitere Rahmeninformationen
+## Weitere Rahmeninformationen
 [Technische Hochschule Mittelhessen](https://www.thm.de/site/)
 
 [Fachbereich MNI](https://www.thm.de/mni/)
