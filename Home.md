@@ -16,7 +16,11 @@ Hier findest du weitere Informationen zum Projekt myCargonaut.
 
 ### Weitere Rahmeninformationen
 [Technische Hochschule Mittelhessen](https://www.thm.de/site/)
+
 [Fachbereich MNI](https://www.thm.de/mni/)
+
 Wintersemester 2021/2022
+
 Modul: [Konzepte moderner Softwareentwicklung](https://www.thm.de/organizer/?option=com_organizer&view=SubjectItem&id=2188)
+
 Dozent: Lukas Kimpel (lukas.kimpel@mni.thm.de)
